@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -596,4 +595,333 @@
                 padding: 24px;
                 border-bottom: 1px solid var(--border);
                 box-shadow: var(--shadow-md);
-                gap: 16
+                gap: 16px;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image-container {
+                max-width: 320px;
+                margin: 0 auto;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .footer-top {
+                flex-direction: column;
+                gap: 32px;
+            }
+
+            .footer-links-grid {
+                width: 100%;
+                justify-content: space-between;
+                gap: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <i class="fa-solid to fa-compass-drafting"></i> YANIS.ENG
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#about" class="nav-item">About</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#achievements" class="nav-item">Achievements</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="section-container">
+            <div class="hero-content">
+                <div class="badge">Future Engineering Undergraduate</div>
+                <h1>Hi, I am <span>Yanis</span>.</h1>
+                <p class="hero-tagline">Aspiring engineer bridging theoretical physics with practical structural designs.</p>
+                <p class="hero-desc">Grade 11 honors student passionate about applied physics, mechanics, and design prototyping. Proven technical competency through top-tier competitive physics and math Olympiads, combined with leadership discipline cultivated on the field.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-image-container">
+                    <div class="about-avatar-placeholder">
+                        <i class="fa-solid fa-user-gear"></i>
+                        <span style="font-size: 0.85rem; font-weight: 600;">[ Headshot Placeholder ]</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p>Driven by curiosity about how the physical world works and a practical mindset to solve architectural and structural issues, I intend to pursue Engineering at the university level. I lean towards understanding the balance between rigid physical limitations and creative system optimization.</p>
+                    <p>Outside of computational models and rigorous equations, I value athletic discipline and team chemistry. Engaging at a competitive level in varsity athletics has heavily shaped my collaborative approach to peer project frameworks and communication velocity.</p>
+                    
+                    <div class="skills-container">
+                        <div>
+                            <div class="skill-group-title">Academic Competencies</div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Analytical Physics</span>
+                                <span class="skill-tag">Classical Mechanics</span>
+                                <span class="skill-tag">Calculus-Based Math</span>
+                                <span class="skill-tag">Structural Logic</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="skill-group-title">Tools & Soft Skills</div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">CAD Modeling Basic</span>
+                                <span class="skill-tag">Team Leadership</span>
+                                <span class="skill-tag">Strategic Planning</span>
+                                <span class="skill-tag">Collaborative Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="section-container">
+            <h2 class="section-title">Academic & Design Projects</h2>
+            <p class="section-subtitle">A curated review of independent engineering concepts and structural problem-solving experiments.</p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-bridge"></i></div>
+                    <h4>Truss Bridge Efficiency Design</h4>
+                    <div class="project-car-details">
+                        <div class="car-metric">
+                            <strong>Context</strong>
+                            Investigated optimal material distribution variants within limited static budgets to prevent geometric deformative failure.
+                        </div>
+                        <div class="car-metric">
+                            <strong>Action</strong>
+                            Designed and stress-tested iterative balsa wood trusses utilizing localized nodes and balanced cross-beams under specific load constraints.
+                        </div>
+                        <div class="car-metric">
+                            <strong>Result</strong>
+                            Achieved a strength-to-weight optimization score placing in the top tier of structural lab groups.
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Statics</span>
+                        <span class="project-tag">Structural Optimization</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-wind"></i></div>
+                    <h4>Aerodynamic Wind-Tunnel Analysis</h4>
+                    <div class="project-car-details">
+                        <div class="car-metric">
+                            <strong>Context</strong>
+                            Sought to analyze how specific convex curvature ratios affect drag parameters on geometric bodies.
+                        </div>
+                        <div class="car-metric">
+                            <strong>Action</strong>
+                            Constructed micro-scale test models and mapped drag behaviors relative to velocity adjustments.
+                        </div>
+                        <div class="car-metric">
+                            <strong>Result</strong>
+                            Successfully charted boundary-layer transitions, providing clear indicators for drag minimization profiles.
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Fluid Dynamics</span>
+                        <span class="project-tag">Experimental Physics</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-calculator"></i></div>
+                    <h4>Olympiad Physics Formulation</h4>
+                    <div class="project-car-details">
+                        <div class="car-metric">
+                            <strong>Context</strong>
+                            Prepared a consolidated compendium parsing advanced kinematics challenges for peer study pathways.
+                        </div>
+                        <div class="car-metric">
+                            <strong>Action</strong>
+                            Deconstructed abstract multi-variable rotational dynamics tasks into structured step-by-step calculus proofs.
+                        </div>
+                        <div class="car-metric">
+                            <strong>Result</strong>
+                            Created a 30-page reference framework adopted by club peers ahead of regional exams.
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Kinematics</span>
+                        <span class="project-tag">Mathematical Proofs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <div class="section-container">
+            <h2 class="section-title">Achievements & Activities</h2>
+            <p class="section-subtitle">Balancing rigorous intellectual milestones with reliable leadership across sports and collaborative clubs.</p>
+            
+            <div class="timeline-container">
+                <div class="timeline-column">
+                    <h3><i class="fa-solid fa-award"></i> Academic Honors</h3>
+                    <div class="timeline-wrapper">
+                        <div class="timeline-item">
+                            <div class="timeline-date">AAPT Global Standings</div>
+                            <div class="timeline-title">Silver Award</div>
+                            <div class="timeline-org">Physics Bowl</div>
+                            <div class="timeline-desc">Ranked internationally for outstanding execution of high-level physics mechanics and thermodynamics calculations under competitive pressure.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">UKMT National Matrix</div>
+                            <div class="timeline-title">Gold Award</div>
+                            <div class="timeline-org">Senior Mathematical Challenge (SMC)</div>
+                            <div class="timeline-desc">Demonstrated advanced logical deduction capabilities and mastery over complex mathematical abstractions.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">Global STEM Olympiad</div>
+                            <div class="timeline-title">Gold Award</div>
+                            <div class="timeline-org">Intermediate Physics Challenge (IPC)</div>
+                            <div class="timeline-desc">Recognized for top-percentile precision in answering experimental logic parameters and advanced mechanics problems.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-column">
+                    <h3><i class="fa-solid fa-basketball"></i> Athletics & Community</h3>
+                    <div class="timeline-wrapper">
+                        <div class="timeline-item">
+                            <div class="timeline-date">School Varsity Athletic Unit</div>
+                            <div class="timeline-title">Active Core Member</div>
+                            <div class="timeline-org">School Basketball Club</div>
+                            <div class="timeline-desc">Cultivated spatial defensive strategies and rigorous physical resilience through dedicated bi-weekly varsity practice modules.</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">Inter-School Leagues</div>
+                            <div class="timeline-title">First-Team Player</div>
+                            <div class="timeline-org">Football Competitive Tournament Squad</div>
+                            <div class="timeline-desc">Contributed consistently to structural play layouts, demanding high-frequency teamwork, intense communication clarity, and situational composure.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-cta">
+                    <h2>Let's Connect</h2>
+                    <p>I am looking for academic feedback, analytical research opportunities, or technical inquiries regarding my upcoming undergraduate transition.</p>
+                </div>
+                <div class="footer-links-grid">
+                    <div>
+                        <div class="footer-col-title">Navigation</div>
+                        <div class="footer-links">
+                            <a href="#about">About</a>
+                            <a href="#projects">Projects</a>
+                            <a href="#achievements">Achievements</a>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="footer-col-title">Connect</div>
+                        <div class="footer-links">
+                            <a href="mailto:yanis.engineering@example.com"><i class="fa-solid fa-envelope"></i> Email Me</a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                            <a href="https://github.com" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Yanis. All Rights Reserved. Prepared for University Admissions.</p>
+                <p>Designed with Focus & Precision</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+        const header = document.getElementById('header');
+
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = mobileToggle.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu on clicking any navigation link
+        document.querySelectorAll('.nav-item').forEach(link => {
+            link.addEventListener('click', () => {
+                if (navLinks.classList.contains('active')) {
+                    navLinks.classList.remove('active');
+                    mobileToggle.querySelector('i').classList.replace('fa-xmark', 'fa-bars');
+                }
+            });
+        });
+
+        // Dynamic Active Navigation Highlight via IntersectionObserver
+        const sections = document.querySelectorAll('section');
+        const navItems = document.querySelectorAll('.nav-item');
+
+        const options = {
+            root: null,
+            threshold: 0.3, // Highlight when section fills 30% of view
+            rootMargin: "-72px 0px 0px 0px" // Account for header size
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    let id = entry.target.getAttribute('id');
+                    navItems.forEach(item => {
+                        if (item.getAttribute('href') === `#${id}`) {
+                            item.classList.add('active');
+                        } else {
+                            item.classList.remove('active');
+                        }
+                    });
+                }
+            });
+        }, options);
+
+        sections.forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
